@@ -89,7 +89,7 @@ flowchart TD
 
 - **Regex decode:** `[^\w\s]` → `^` = NOT, `\w` = letter/digit, `\s` = space → "jo letter ya space nahi" = punctuation. `\d+` = ek ya zyada digits.
 - Model **text nahi samajhta**, sirf numbers → isliye TF-IDF (ya CountVectorizer).
-- **Naye data pe `transform`**, `fit_transform` nahi — warna vocabulary badal jayegi aur columns match nahi karenge (Pattern 6 jaisa hi rule).
+- **Naye data pe `transform`**, `fit_transform` nahi — warna vocabulary badal jayegi aur columns match nahi karenge (master sheet ka **Pattern 8** — scaling wala hi rule).
 - Preprocessing order: **lower → punctuation → numbers → strip** (LPNS).
 - Repo version me coefficients ka `barh` plot bhi tha (top words) — optional, isliye yahan skip.
 

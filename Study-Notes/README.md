@@ -7,7 +7,7 @@
 
 | # | File | Kya hai | Core functions (yaad karne layak) |
 |---|---|---|---|
-| ⭐ | [00_Functions_Master.md](00_Functions_Master.md) | **Pehle yeh.** 10 patterns + saare library functions ki table (labs, use, frequency, usefulness) | — |
+| ⭐ | [00_Functions_Master.md](00_Functions_Master.md) | **Pehle yeh.** 12 patterns (samjho → code → labs) + saare library functions ki table (aasaan explanation, syntax, example, labs, use, frequency, usefulness) | — |
 | 1 | [Lab 01 — NumPy, Pandas, Matplotlib basics](Lab-01_NumPy-Pandas-Matplotlib-Basics.md) | arrays, tables, 5 graph types | `np.array`, `pd.DataFrame`, `read_csv`, `describe`, `plt.plot/bar/hist/pie/scatter` |
 | 2 | [Lab 02 — Basic Statistics](Lab-02_Basic-Statistics.md) | mean … z-score + 5 graphs | `np.mean/median/percentile/var/std`, `mode`, `plt.boxplot` |
 | 3 | [Lab 03 — Preprocessing + Feature Selection](Lab-03_Data-Preprocessing-Feature-Selection.md) | clean → scale → split; variance + correlation | `drop_duplicates`, `isnull`, `fillna`, `StandardScaler`, `MinMaxScaler`, `var`, `corr` |
@@ -32,7 +32,7 @@ Ek family ke labs ka code 70–90 % same hai — ek samjha toh baaki jaldi.
 
 | Time | Padho | Kyun is order me |
 |---|---|---|
-| 0:00 – 0:45 | **00_Functions_Master** → Section A (10 patterns) + B (Top 25) | poore lab ka DNA |
+| 0:00 – 0:45 | **00_Functions_Master** → Section A (12 patterns) + B (Top 25) | poore lab ka DNA |
 | 0:45 – 1:30 | Lab **1 → 2 → 3** | NumPy / Pandas / Matplotlib ki neev |
 | 1:30 – 2:45 | Lab **6 → 5 → 8 → 11** | CSV + `iloc` + supervised skeleton; 8 & 11 ka boundary code same |
 | 2:45 – 3:45 | Lab **12 → 13 → 16** | `load_xxx()` + split family; metrics |

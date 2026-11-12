@@ -98,7 +98,7 @@ flowchart TD
 
 ## 5. Yaad rakhne ki tricks + exam tips
 
-- **Lab 8 ka plotting code = Lab 11 ka plotting code** (sirf colours/labels alag). Ek baar yaad = do lab cover. Template master sheet ke **Pattern 9** me hai.
+- **Lab 8 ka plotting code = Lab 11 ka plotting code** (sirf colours/labels alag). Ek baar yaad = do lab cover. Template + har line ka matlab master sheet ke **Pattern 11** me hai.
 - Boundary mantra: **grid banao → flat karo → predict → wapas grid shape → colour bharo → asli points daalo**.
 - Boundary plot sirf **2 features** pe banta hai (2D) — isliye X me sirf 2 bands.
 - Confusion matrix layout yaad: `[[TN, FP], [FN, TP]]` (rows = actual, columns = predicted).
