@@ -21,6 +21,11 @@ $$ \hat{y} = \arg\max_c \sum_{i \in N_k(\mathbf{x}^*)} \mathbb{I}(y_i = c) $$
 - **F1-Score**: $2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}$
 
 ## How to Run
-'''bash
+```bash
 python experiment_11.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![k-NN Confusion Matrix](./confusion_matrix_plot.png)

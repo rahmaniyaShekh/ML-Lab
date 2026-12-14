@@ -23,6 +23,11 @@ Root Mean Squared Error (RMSE):
 $$ \text{RMSE} = \sqrt{\frac{1}{m} \text{SSR}} $$
 
 ## How to Run
-'''bash
+```bash
 python experiment_06.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![Linear Regression Fit and Residuals](./linear_regression_plot.png)

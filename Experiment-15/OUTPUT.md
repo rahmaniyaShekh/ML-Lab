@@ -1,12 +1,12 @@
 # Execution Output - Experiment 15
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_15.py'
-- **Working Directory**: 'Experiment-15'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_15.py`
+- **Working Directory**: `Experiment-15`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 15: K-MEANS CLUSTERING WITH VARYING K VALUES
 ============================================================
@@ -31,7 +31,8 @@ K =  5 | Within-Cluster Sum of Squares (Inertia):   0.8950 | Cluster Centroids:
  [4.9  5.35]
  [8.9  8.35]]
 
+Cluster visualization saved successfully to D:\vs code\Ml-Lab\Experiment-15\kmeans_clusters.png
 Elbow plot saved successfully to D:\vs code\Ml-Lab\Experiment-15\elbow_plot.png
 
 Experiment 15 executed successfully!
-'''
+```

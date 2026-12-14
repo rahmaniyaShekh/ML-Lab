@@ -1,12 +1,12 @@
 # Execution Output - Experiment 18
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_18.py'
-- **Working Directory**: 'Experiment-18'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_18.py`
+- **Working Directory**: `Experiment-18`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 18: PCA DIMENSIONALITY REDUCTION ON LARGE DATASETS
 ============================================================
@@ -35,4 +35,4 @@ Optimal Components for 95% Variance Retention: k = 1 (out of 15)
 Variance plot saved successfully to D:\vs code\Ml-Lab\Experiment-18\pca_variance_plot.png
 
 Experiment 18 executed successfully!
-'''
+```

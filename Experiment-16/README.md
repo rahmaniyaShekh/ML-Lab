@@ -18,6 +18,11 @@ Implement and compare Bagging (Bootstrap Aggregation - Random Forest, Bagging Cl
 - **Primary Benefit**: Reduces model bias and builds strong learners from weak base learners.
 
 ## How to Run
-'''bash
+```bash
 python experiment_16.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![Ensemble Architectures Comparison](./ensemble_comparison_plot.png)

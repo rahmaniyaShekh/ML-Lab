@@ -1,12 +1,12 @@
 # Execution Output - Experiment 14
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_14.py'
-- **Working Directory**: 'Experiment-14'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_14.py`
+- **Working Directory**: `Experiment-14`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 14: PRINCIPAL COMPONENT ANALYSIS (PCA) FEATURE REDUCTION
 ============================================================
@@ -38,5 +38,7 @@ Component PC1: 97.15% variance explained
 Component PC2: 1.63% variance explained
 Total Cumulative Explained Variance: 98.78%
 
+PCA 2D plot saved successfully to D:\vs code\Ml-Lab\Experiment-14\pca_2d_plot.png
+
 Experiment 14 executed successfully!
-'''
+```

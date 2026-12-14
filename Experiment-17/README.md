@@ -15,6 +15,11 @@ $$ \text{IDF}(t, D) = \log\left( \frac{1 + |D|}{1 + |\{d \in D : t \in d\}|} \ri
 $$ \text{TF-IDF}(t, d, D) = \text{TF}(t, d) \times \text{IDF}(t, D) $$
 
 ## How to Run
-'''bash
+```bash
 python experiment_17.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![TF-IDF Sentiment Feature Weights](./tfidf_features_plot.png)

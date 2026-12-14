@@ -1,14 +1,14 @@
 # Execution Output - Experiment 12
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_12.py'
-- **Working Directory**: 'Experiment-12'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_12.py`
+- **Working Directory**: `Experiment-12`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
-EXPERIMENT 12: NAVE BAYESIAN CLASSIFIER
+EXPERIMENT 12: NAIVE BAYESIAN CLASSIFIER
 ============================================================
 
 Dataset Sample:
@@ -36,5 +36,7 @@ Detailed Classification Report:
 weighted avg       0.83      0.75      0.73         4
 
 
+Naive Bayes plot saved successfully to D:\vs code\Ml-Lab\Experiment-12\naive_bayes_plot.png
+
 Experiment 12 executed successfully!
-'''
+```

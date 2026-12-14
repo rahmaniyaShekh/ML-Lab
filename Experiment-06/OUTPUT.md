@@ -1,12 +1,12 @@
 # Execution Output - Experiment 06
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_06.py'
-- **Working Directory**: 'Experiment-06'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_06.py`
+- **Working Directory**: `Experiment-06`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 06: LINEAR REGRESSION HYPERPLANE FITTING & SSR
 ============================================================
@@ -22,7 +22,9 @@ Root Mean Squared Error (RMSE):        0.5193
 Scikit-Learn Intercept:    -1.0196
 Scikit-Learn Coefficients: [0.62123225 0.95057562 2.79832481]
 Scikit-Learn SSR:          2.6969
-R-squared Score (R^2):      0.9990
+R-squared Score (R^2):     0.9990
+
+Linear regression plot saved successfully to D:\vs code\Ml-Lab\Experiment-06\linear_regression_plot.png
 
 Experiment 06 executed successfully!
-'''
+```

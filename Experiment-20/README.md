@@ -18,6 +18,11 @@ where:
 - $r + \gamma \max_{a'} Q(s', a') - Q(s, a)$ is the Temporal Difference (TD) error.
 
 ## How to Run
-'''bash
+```bash
 python experiment_20.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![Q-Learning Convergence Plot](./rl_training_plot.png)

@@ -11,6 +11,11 @@ $$ \min_{j, c} \left[ \sum_{x_i \in R_1(j,c)} (y_i - \hat{y}_{R_1})^2 + \sum_{x_
 where $\hat{y}_{R_m}$ is the mean response value of training observations in region $R_m$.
 
 ## How to Run
-'''bash
+```bash
 python experiment_10.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![Regression Tree Cost Estimation](./regression_tree_plot.png)

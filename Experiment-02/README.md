@@ -9,10 +9,15 @@ In machine learning:
 - **Dependent Variable ($Y$)**: Target variable or output class $Y \in \mathbb{R}^n$ that the model seeks to predict based on $X$.
 
 ## File Description
-- 'dataset.csv': Contains loan applicant attributes ('Age', 'Experience', 'Income', 'CreditScore') as independent features and 'Approved' (binary) as the target variable.
-- 'experiment_02.py': Script using Pandas to isolate $X$ ('df.drop(columns=['Approved'])') and $Y$ ('df['Approved']').
+- `dataset.csv`: Contains loan applicant attributes (`Age`, `Experience`, `Income`, `CreditScore`) as independent features and `Approved` (binary) as the target variable.
+- `experiment_02.py`: Script using Pandas to isolate $X$ (`df.drop(columns=['Approved'])`) and $Y$ (`df['Approved']`).
 
 ## How to Run
-'''bash
+```bash
 python experiment_02.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![Feature and Target Distribution](./feature_target_plot.png)

@@ -1,12 +1,12 @@
 # Execution Output - Experiment 08
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_08.py'
-- **Working Directory**: 'Experiment-08'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_08.py`
+- **Working Directory**: `Experiment-08`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 08: LOGISTIC REGRESSION CLASSIFIER FROM CSV
 ============================================================
@@ -37,5 +37,7 @@ Classification Report (Test Data):
 weighted avg       1.00      1.00      1.00         3
 
 
+Logistic regression plot saved successfully to D:\vs code\Ml-Lab\Experiment-08\logistic_regression_plot.png
+
 Experiment 08 executed successfully!
-'''
+```

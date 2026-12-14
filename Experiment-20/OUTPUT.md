@@ -1,12 +1,12 @@
 # Execution Output - Experiment 20
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_20.py'
-- **Working Directory**: 'Experiment-20'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_20.py`
+- **Working Directory**: `Experiment-20`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 20: REINFORCEMENT LEARNING (Q-LEARNING ALGORITHM)
 ============================================================
@@ -25,10 +25,10 @@ Environment Transition Rules Sample:
 --- Training Q-Learning Agent for 500 Episodes ---
 
 --- Final Q-Learning Performance Metrics ---
-Goal Reached Success Rate (Accuracy): 91.20%
-Average Reward (Last 50 Episodes):     84.70
+Goal Reached Success Rate (Accuracy): 78.00%
+Average Reward (Last 50 Episodes):     52.62
 
 Training curve plot saved successfully to D:\vs code\Ml-Lab\Experiment-20\rl_training_plot.png
 
 Experiment 20 executed successfully!
-'''
+```

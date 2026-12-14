@@ -23,6 +23,11 @@ Given two points $\mathbf{u} = (u_1, u_2, \dots, u_n)$ and $\mathbf{v} = (v_1, v
    $$ d_{Cheb}(\mathbf{u}, \mathbf{v}) = \max_{i=1 \dots n} |u_i - v_i| $$
 
 ## How to Run
-'''bash
+```bash
 python experiment_07.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![Pairwise Distance Heatmap](./distance_heatmap.png)

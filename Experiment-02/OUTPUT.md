@@ -1,12 +1,12 @@
 # Execution Output - Experiment 02
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_02.py'
-- **Working Directory**: 'Experiment-02'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_02.py`
+- **Working Directory**: `Experiment-02`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 02: SPLITTING INDEPENDENT (X) AND DEPENDENT (Y) VARIABLES
 ============================================================
@@ -52,5 +52,7 @@ Shape of Y: (10,)
 9    1
 Name: Approved, dtype: int64
 
+Plot saved successfully to D:\vs code\Ml-Lab\Experiment-02\feature_target_plot.png
+
 Experiment 02 executed successfully!
-'''
+```

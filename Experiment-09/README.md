@@ -14,6 +14,11 @@ The reduction in entropy achieved by partitioning samples on attribute $A$:
 $$ \text{Gain}(S, A) = H(S) - \sum_{v \in \text{Values}(A)} \frac{|S_v|}{|S|} H(S_v) $$
 
 ## How to Run
-'''bash
+```bash
 python experiment_09.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![Decision Tree Diagram](./decision_tree_diagram.png)

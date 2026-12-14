@@ -1,12 +1,12 @@
 # Execution Output - Experiment 11
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_11.py'
-- **Working Directory**: 'Experiment-11'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_11.py`
+- **Working Directory**: `Experiment-11`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 11: k-NEAREST NEIGHBORS (k-NN) & CONFUSION MATRIX
 ============================================================
@@ -32,5 +32,7 @@ Precision:            1.0000
 Recall:               1.0000
 F1-Score:             1.0000
 
+Confusion matrix plot saved successfully to D:\vs code\Ml-Lab\Experiment-11\confusion_matrix_plot.png
+
 Experiment 11 executed successfully!
-'''
+```

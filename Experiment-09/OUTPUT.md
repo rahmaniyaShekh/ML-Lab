@@ -1,12 +1,12 @@
 # Execution Output - Experiment 09
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_09.py'
-- **Working Directory**: 'Experiment-09'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_09.py`
+- **Working Directory**: `Experiment-09`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 09: DECISION TREE CLASSIFICATION & INFERENCE
 ============================================================
@@ -39,6 +39,7 @@ Training Dataset:
 |   |--- Humidity >  0.50
 |   |   |--- class: Yes
 
+Decision tree diagram saved successfully to D:\vs code\Ml-Lab\Experiment-09\decision_tree_diagram.png
 
 --- New Sample Inference ---
 New Sample Features:
@@ -48,4 +49,4 @@ Outlook Temperature Humidity  Windy
 Predicted Classification ('PlayTennis'): => No
 
 Experiment 09 executed successfully!
-'''
+```

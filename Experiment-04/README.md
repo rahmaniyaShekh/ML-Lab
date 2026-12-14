@@ -16,6 +16,11 @@ $$ b \leftarrow b + \eta (y - \hat{y}) $$
 where $\eta$ is the learning rate.
 
 ## How to Run
-'''bash
+```bash
 python experiment_04.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![Perceptron Decision Boundary](./perceptron_boundary.png)

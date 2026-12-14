@@ -1,12 +1,12 @@
 # Execution Output - Experiment 04
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_04.py'
-- **Working Directory**: 'Experiment-04'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_04.py`
+- **Working Directory**: `Experiment-04`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 04: PERCEPTRON ALGORITHM IMPLEMENTATION
 ============================================================
@@ -26,5 +26,7 @@ Custom Perceptron Accuracy: 100.00%
 Learned Weights: [0.027 0.003], Bias: -0.09
 Scikit-Learn Perceptron Accuracy: 100.00%
 
+Perceptron boundary plot saved successfully to D:\vs code\Ml-Lab\Experiment-04\perceptron_boundary.png
+
 Experiment 04 executed successfully!
-'''
+```

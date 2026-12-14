@@ -1,12 +1,12 @@
 # Execution Output - Experiment 10
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_10.py'
-- **Working Directory**: 'Experiment-10'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_10.py`
+- **Working Directory**: `Experiment-10`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 10: REGRESSION TREE FOR COST ESTIMATION
 ============================================================
@@ -54,5 +54,7 @@ R-squared Score (R^2):      0.9961
        1750         3         6             80
 Estimated Cost: $305,000.00
 
+Regression tree plot saved successfully to D:\vs code\Ml-Lab\Experiment-10\regression_tree_plot.png
+
 Experiment 10 executed successfully!
-'''
+```

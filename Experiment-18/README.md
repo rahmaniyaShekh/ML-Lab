@@ -14,6 +14,11 @@ Select minimal $k^*$ such that:
 $$ k^* = \arg\min_{k} \left\{ \text{Cumulative Variance}(k) \ge 0.95 \right\} $$
 
 ## How to Run
-'''bash
+```bash
 python experiment_18.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![PCA Scree and Cumulative Variance Plot](./pca_variance_plot.png)

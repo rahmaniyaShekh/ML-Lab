@@ -35,21 +35,21 @@ def run_experiment(exp_num):
         md_content = f"""# Execution Output - Experiment {exp_num:02d}
 
 ## Environment & Run Details
-- **Script Executed**: '{script_name}'
-- **Working Directory**: '{exp_dir}'
-- **Python Version**: '{sys.version.split()[0]}'
+- **Script Executed**: `{script_name}`
+- **Working Directory**: `{exp_dir}`
+- **Python Version**: `{sys.version.split()[0]}`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 {stdout_output}
-'''
+```
 """
         if stderr_output:
             md_content += f"""
-## Error Logs ('stderr')
-'''text
+## Error Logs (`stderr`)
+```text
 {stderr_output}
-'''
+```
 """
 
         with open(output_md_path, "w", encoding="utf-8") as f:
@@ -64,15 +64,15 @@ def run_experiment(exp_num):
         
         md_content = f"""# Execution Output - Experiment {exp_num:02d} (FAILED)
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 {e.stdout.strip()}
-'''
+```
 
-## Error Output ('stderr')
-'''text
+## Error Output (`stderr`)
+```text
 {e.stderr.strip()}
-'''
+```
 """
         with open(output_md_path, "w", encoding="utf-8") as f:
             f.write(md_content)

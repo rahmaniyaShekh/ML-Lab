@@ -17,6 +17,11 @@ Minimizes fuzzy set cross-entropy between high-dimensional similarities $p_{ij}$
 $$ \mathcal{L}_{UMAP} = \sum_{i \neq j} \left[ p_{ij} \log \frac{p_{ij}}{q_{ij}} + (1 - p_{ij}) \log \frac{1 - p_{ij}}{1 - q_{ij}} \right] $$
 
 ## How to Run
-'''bash
+```bash
 python experiment_19.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![UMAP vs PCA 2D Projection](./umap_vs_pca.png)

@@ -1,12 +1,12 @@
 # Execution Output - Experiment 17
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_17.py'
-- **Working Directory**: 'Experiment-17'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_17.py`
+- **Working Directory**: `Experiment-17`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 17: TEXT PREPROCESSING & SENTIMENT ANALYSIS
 ============================================================
@@ -40,5 +40,7 @@ Training Accuracy: 100.00%
 Review: 'Extremely satisfied! Outstanding design and superb quality.' => Predicted Sentiment: [Negative]
 Review: 'Worst item ever bought, complete rubbish and zero response from seller.' => Predicted Sentiment: [Positive]
 
+TF-IDF feature weights plot saved successfully to D:\vs code\Ml-Lab\Experiment-17\tfidf_features_plot.png
+
 Experiment 17 executed successfully!
-'''
+```

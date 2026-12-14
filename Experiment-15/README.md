@@ -13,6 +13,13 @@ $$ J = \sum_{k=1}^{K} \sum_{\mathbf{x}_i \in C_k} \|\mathbf{x}_i - \boldsymbol{\
 $$ \boldsymbol{\mu}_k = \frac{1}{|C_k|} \sum_{\mathbf{x}_i \in C_k} \mathbf{x}_i $$
 
 ## How to Run
-'''bash
+```bash
 python experiment_15.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![K-Means Clustering for Varying K](./kmeans_clusters.png)
+
+![Elbow Method for Optimal K](./elbow_plot.png)

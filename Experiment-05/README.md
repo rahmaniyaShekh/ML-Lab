@@ -27,6 +27,11 @@ $$ \delta^{(1)} = (\delta^{(2)} (\mathbf{W}^{(2)})^T) \odot \sigma'(\mathbf{z}^{
 $$ \frac{\partial \mathcal{L}}{\partial \mathbf{W}^{(1)}} = \frac{1}{m} \mathbf{X}^T \delta^{(1)} $$
 
 ## How to Run
-'''bash
+```bash
 python experiment_05.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![ANN Loss Convergence](./ann_loss_plot.png)

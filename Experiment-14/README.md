@@ -24,6 +24,11 @@ Explained variance ratio for component $j$:
 $$ \text{EVR}_j = \frac{\lambda_j}{\sum_{i=1}^{d} \lambda_i} $$
 
 ## How to Run
-'''bash
+```bash
 python experiment_14.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![PCA 2D Projection](./pca_2d_plot.png)

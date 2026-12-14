@@ -1,12 +1,12 @@
 # Execution Output - Experiment 01
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_01.py'
-- **Working Directory**: 'Experiment-01'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_01.py`
+- **Working Directory**: `Experiment-01`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 01: BASIC EXERCISES ON NUMPY, PANDAS, MATPLOTLIB
 ============================================================
@@ -59,4 +59,4 @@ max    19.000000   5.500000  75.300000   1.000000
 Plot saved successfully to D:\vs code\Ml-Lab\Experiment-01\plot.png
 
 Experiment 01 executed successfully!
-'''
+```

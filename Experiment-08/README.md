@@ -15,6 +15,11 @@ Accuracy metric:
 $$ \text{Accuracy} = \frac{\text{Number of Correct Predictions}}{\text{Total Samples}} \times 100\% $$
 
 ## How to Run
-'''bash
+```bash
 python experiment_08.py
-'''
+```
+
+## Output & Visualization
+See [OUTPUT.md](./OUTPUT.md) for the full execution output.
+
+![Logistic Regression Decision Boundary](./logistic_regression_plot.png)

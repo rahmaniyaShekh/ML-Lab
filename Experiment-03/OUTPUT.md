@@ -1,12 +1,12 @@
 # Execution Output - Experiment 03
 
 ## Environment & Run Details
-- **Script Executed**: 'experiment_03.py'
-- **Working Directory**: 'Experiment-03'
-- **Python Version**: '3.13.2'
+- **Script Executed**: `experiment_03.py`
+- **Working Directory**: `Experiment-03`
+- **Python Version**: `3.13.2`
 
-## Terminal Output ('stdout')
-'''text
+## Terminal Output (`stdout`)
+```text
 ============================================================
 EXPERIMENT 03: DATAFRAME OPERATIONS & PREPROCESSING PIPELINE
 ============================================================
@@ -76,9 +76,11 @@ A    5
 B    3
 Name: count, dtype: int64
 
+Scaling comparison plot saved successfully to D:\vs code\Ml-Lab\Experiment-03\scaling_comparison.png
+
 --- (e) Train-Test Dataset Splitting ---
 X_train shape: (5, 4), Y_train shape: (5,)
 X_test shape:  (3, 4), Y_test shape:  (3,)
 
 Experiment 03 executed successfully!
-'''
+```
